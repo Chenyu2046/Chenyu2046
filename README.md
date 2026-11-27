@@ -25,17 +25,19 @@ Building software close to the system boundary — from kernel observability and
 
 ## 💼 Experience
 
-### Harman International
-**C++ Embedded Software Intern** · 2026.05 — Present
+### Samsung
+**C++ Software Development Intern** · 2026.05 — 2026.09
 
-Automotive Karaoke DSP software around **Audio HAL, AIDL/HIDL IPC, real-time audio processing and runtime concurrency**.
+Automotive Karaoke audio and MCIPC infrastructure on **Android / Linux**, focusing on real-time DSP, IPC concurrency, performance and reliability.
 
-- Decoupled IPC control requests from real-time processing through a dedicated control path and message queue.
-- Built DSP frame adaptation for variable HAL frame sizes and fixed-size algorithm blocks.
-- Hardened Processor/buffer lifecycle with concurrency boundaries and sanitizer-backed stress validation.
+- **Audio HAL / ALSA:** Decoupled control and audio paths; hardened DSP hot updates, Reset concurrency and buffer lifecycle; supported 2/4-channel processing.
+- **FFmpeg / GStreamer:** Integrated streaming decode, resampling, PCM normalization and fixed-frame DSP plugin processing.
+- **MCIPC:** Used Unix Domain Sockets and POSIX shared-memory ring buffers; reduced queue-full rate from 12% to 3% with exponential backoff, jitter and deadlines.
+- **Performance & reliability:** Profiled scheduling, lock contention and buffer waits with Perfetto / perf; validated 4,000 concurrency cycles and 1,000 abnormal-restart cycles.
+- **Code Quality Agent:** Automated CodeSonar fixes and Gerrit/CI regression validation; processed ~7,000 warnings with a 90% first-pass integration rate.
 
 ### MetaApp
-**iOS Software Engineer Intern** · 2025.09 — 2026.02
+**Client Software Engineer Intern** · 2025.09 — 2026.02
 
 Worked on high-traffic resource-list/search flows, state handling and performance optimization for GPark.
 
